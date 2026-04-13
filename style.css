@@ -1,0 +1,388 @@
+body{
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+header {
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: antiquewhite;
+}
+nav ul{
+    color: grey;
+    list-style-type: none;
+    margin: 0;
+    padding-top: 15px;
+    gap: 60px;
+    justify-content: space-around;
+    align-items: bottom;
+    display: flex;
+    height: 50%;
+    font-size: 1.5rem;
+}
+
+nav ul li a {
+    color: rgb(0, 0, 0);
+    list-style-type: none;
+    font-size: 1.5rem;
+    font-family: "Fustat", sans-serif;
+    font-weight: 525;
+    font-style: normal;
+    text-decoration: none;
+}
+
+.navigation {
+  margin-left: auto;
+}
+
+h1{
+    color: black;
+    font-size: 1.2rem;
+    font-weight: 550;
+    position: relative;
+    margin: 40px;
+    padding-top: 15px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  width: 70px;   
+  height: 170px;
+  object-fit: cover;
+}
+
+.geist-mono {
+  font-family: "Geist Mono", monospace;
+  font-optical-sizing: auto;
+  font-style: normal;
+  margin: 0;
+  line-height: 1.1;
+}
+
+.geist-mono span {
+    display: block;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+
+.rectangle-1 {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    top: 0;
+    z-index: 1000;
+}
+
+.rectangle-1 img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+}
+
+.hero{
+  width: 100%;
+  padding: 40px 48px 0 48px;
+  display: flex;
+  box-sizing: border-box;
+  flex-direction: column;
+  align-items: stretch;
+  z-index: 1000;
+  top:
+  position: sticky;
+}
+
+
+
+.home {
+    color: black;
+}
+
+.about{
+    color: black;
+}
+
+.shop{
+    color: black;
+}
+
+.folder-tabs {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    gap: 0;
+    background-color: transparent;
+    opacity: 1;
+    pointer-events: none;
+    margin-top: 30px;
+    position: relative;
+    z-index: 1;
+    
+}
+
+.folder-tabs.active{
+    display: flex;
+    /* opacity: 1; */
+    
+}
+
+.tab.active{
+  transform: translateY(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.folder-tabs.inactive{
+  opacity: 0%;
+  pointer-events: none;
+}
+
+/* TAB SHAPE */
+.tab {
+    transform: translateY(30px);
+    opacity: 0;
+    display: inline-bloack;
+    width: auto;
+    padding: 10px 15px;
+    border-radius: 20px 20px 0 0; /* 👈 top rounded, bottom flat */
+    border: 1px solid #000;
+    background: lightblue;
+    border-bottom: none; /* 👈 connects to content */
+    position: relative;
+    cursor: pointer;
+    font-size: 0.8rem;
+    font-family: "Fustat", sans-serif;
+    font-weight: 525;
+    pointer-events: none;
+    transition: transform 0.4s ease-in-out, opacity 0.4s ease-in-out;;
+}
+
+.tab-1.active {
+  background: #dbe6ea; /* light blue */
+  transition-delay: 0s;
+}
+
+.tab-2.active {
+  background: #9a9448; /* olive */
+  color: white;
+  transition-delay: 0.15s;
+}
+
+.tab-1 {
+  background: #dbe6ea; /* light blue */
+  transition-delay: 0.15s;
+}
+
+.tab-2 {
+  background: #9a9448; /* olive */
+  color: white;
+  transition-delay: 0s;
+}
+
+.project1-body {
+  width: 100%;
+  background: linear-gradient(to bottom, rgb(214, 237, 245), rgb(129, 161, 172));
+  padding: 28px 0 80px;
+  position: relative;
+  z-index: 2;
+}
+
+.project-inner{
+    align-content: center;
+    padding-left: 50px;
+    margin: 80px;
+    padding: 20px;
+    
+}
+
+.project-title {
+  font-family: "Fustat", sans-serif;
+  font-weight: 500;
+  font-size: 50px;
+  line-height: 1.1;
+  margin: 0;
+  color: black;
+  padding-bottom: 40px;
+  padding-left: 50px;
+}
+
+.project-layout {
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+  margin-bottom: 55px;
+}
+
+
+.project-description {
+  margin: 50px;
+  padding-bottom: 100px; 
+  display: flex;
+  flex-direction: row;
+  gap: 240px;
+}
+
+.project-description p {
+  font-family: "Fustat", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.project-meta p {
+  font-family: "Geist Mono", monospace;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.project-meta  {
+  margin-left: 120px;
+}
+
+.project-layout {
+    margin: 100px;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+   
+}
+
+.project-gallery {
+  display: flex;
+  align-content: center;
+  gap: 28px;
+  margin-top: 80px;
+}
+
+.gallery-img {
+  max-width: 500px;
+  height: auto;
+  display: block;
+}
+
+.project1-main-image {
+  display: flex;
+  align-content: center;
+}
+
+.project1-main-image img {
+  width: 700px;
+  height: auto;
+}
+
+
+.project1-image-row {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 80px 0;
+}
+
+.project1-image-row-staggered {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 50px;
+  margin: 80px 0;
+}
+
+.project1-image-row-staggered .gallery-img {
+  width: 320px;
+  height: auto;
+  display: block;
+
+}
+
+.project1-image-row-staggered .gallery-img:last-child {
+  margin-top: 200px;
+}
+
+
+
+.project1-image-last-three {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.project1-image-last-three img {
+  width: 500px;
+  height: auto;
+  display: block;
+}
+
+.project2-body {
+  width: 100%;
+  background: linear-gradient(to bottom, #6b7729, #49511d);
+  padding: 28px 0 80px;
+}
+
+.project2-main-image {
+  display: flex;
+  align-content: center;
+}
+
+.project2-main-image img {
+  width: 700px;
+  height: auto;
+}
+
+.project2-1-image-row{
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: row;
+  gap: 40px;
+  margin: 10px;
+  padding-top: 200px;
+}
+
+.project2-1-image-row img{
+  width: 300px;
+  height: auto;
+}
+
+.project2-2-image-row{
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: row;
+  gap: 40px;
+  margin: 10px;
+  padding-bottom: 200px;
+}
+
+.project2-2-image-row img{
+  width: 300px;
+  height: auto;
+}
+
+.project2-image-last-three {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.project2-image-last-three img {
+  width: 500px;
+  height: auto;
+  display: block;
+}
